@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>خدمات التسويق الرقمي | واو للتسويق</title>
+<meta name="description" content="الاستراتيجية التسويقية، الإعلانات المدفوعة، التجارة الإلكترونية، متاجر زد، المحتوى، الهوية، التحليلات والحلول الرقمية.">
+<link rel="stylesheet" href="css/site.css">
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body data-page="services">
+<main id="top">
+
+<section class="ph"><div class="room stage">
+  <div class="glow"></div>
+  <div class="o" style="width:50vw;height:19vw;left:-12vw;top:62%;transform:rotate(10deg)"></div>
+  <div class="wrap ph-g">
+    <div class="txt">
+      <div class="crumb rv"><a href="index.html">الرئيسية</a><span>/</span><span>خدماتنا</span></div>
+      <span class="tag rv"><i></i>خدماتنا / ٠١</span>
+      <h1 class="H"><span data-split>منظومة متكاملة.</span><br><span data-split style="--d:180ms">هدف</span> <span class="s" data-split style="--d:300ms">واحد.</span></h1>
+      <p class="lead rv" style="--d:500ms">نربط التخطيط بالإبداع والأداء والتجربة الرقمية، عشان كل جزء من التسويق يعمل ضمن صورة واحدة.</p>
+      <div class="chips rv" id="chips" style="--d:650ms;margin-top:30px"></div>
+    </div>
+    <div class="ph-v rv" style="--d:300ms"><div class="win" data-art="7"></div></div>
+  </div>
+</div></section>
+
+<section class="sec" style="padding-top:clamp(50px,8vh,90px)">
+  <div class="wrap sh"><span class="tag"><i></i>الخبرات / ٠٢</span><h2 class="H h2"><span data-split>ثماني خدمات.</span> <span class="s" data-split style="--d:150ms">صورة واحدة.</span></h2></div>
+  <div id="svbs"></div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="band"><div class="wrap">
+    <div class="ln"><span class="k">٠١</span><span data-fill>كل خدمة تبدأ بسؤال:</span></div>
+    <div class="ln"><span class="k">٠٢</span><span data-fill>وش الأثر اللي نحتاج <span class="s">نصنعه؟</span></span></div>
+  </div></div>
+  <div class="wrap"><p class="lead rv" style="margin-top:30px">ثم نختار الأدوات والقنوات والتجربة التي تخدم هذا الأثر بوضوح.</p></div>
+</section>
+
+<section class="sec" style="padding-top:0"><div class="wrap faqw">
+  <div><span class="tag"><i></i>أسئلة متكررة / ٠٣</span><h2 class="H h2" style="margin-top:22px"><span data-split>قبل ما</span> <span class="s" data-split style="--d:120ms">نبدأ.</span></h2>
+    <p class="lead rv" style="margin-top:20px">ما لقيت جواب سؤالك؟ اسألنا مباشرة.</p>
+    <a class="lnk rv" href="https://wa.me/966595797076?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%B3%D8%A4%D8%A7%D9%84%20%D8%B9%D9%86%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%D9%83%D9%85.">اسألنا عبر واتساب <i>←</i></a></div>
+  <div class="faq rv" id="faq"></div>
+</div></section>
+
+</main>
+<script src="js/site.js"></script>
+<script>
+const {SVC,p2,art,waSvc}=WOW;
+document.getElementById('chips').innerHTML=SVC.map((s,i)=>`<a href="#s${i+1}"><small>${p2(i+1)}</small>${s.k}</a>`).join('');
+document.getElementById('svbs').innerHTML=SVC.map((s,i)=>`<article class="svb rv" id="s${i+1}">
+ <div class="vv"><div class="win">${art(i)}</div></div>
+ <div><span class="no">${p2(i+1)} / 08</span><h2>${s.t}</h2><p class="d">${s.d}</p>
+  <div class="fit"><b>مناسبة لك إذا</b>${s.fit}</div>
+  <div class="acts"><a class="btn mint sm" href="${waSvc(s.t)}">اطلب الخدمة عبر واتساب <span class="ar">←</span></a><a class="btn line sm" href="contact.html#s${i+1}">نموذج التواصل</a></div></div>
+ <div class="inc"><h4>وش تشمل؟</h4><ul>${s.inc.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+</article>`).join('');
+const FAQ=[['هل لازم آخذ كل الخدمات؟','لا. نبدأ من احتياجك الفعلي: ممكن خدمة وحدة مثل الإعلانات أو تطوير المتجر، وممكن منظومة كاملة. المهم إن كل اللي نسويه يخدم نفس الهدف.'],
+ ['هل تشتغلون مع متاجر زد بس؟','لا. نسوّق لكل أنواع العلامات التجارية، داخل التجارة الإلكترونية وخارجها. واعتمادنا كمزود خدمة موثّق من منصة زد ميزة إضافية لتجار المنصة.'],
+ ['كم تكلفة الخدمة؟','تختلف حسب النطاق والأهداف وحجم العمل. بعد جلسة التعارف نرسل لك تصور واضح وعرض مفصّل بدون التزامات مخفية.'],
+ ['متى أشوف النتائج؟','يعتمد على الخدمة. الإعلانات تعطي مؤشرات من الأسابيع الأولى، بينما أثر الاستراتيجية والمحتوى والهوية تراكمي. نتفق على المؤشرات والمراحل من البداية عشان تعرف وش تتوقع ومتى.'],
+ ['كيف نبدأ؟','عبّ نموذج التواصل أو راسلنا واتساب. نرتب جلسة تعارف نفهم فيها علامتك وأهدافك، ثم نرسل لك التصور والعرض.'],
+ ['هل تقدمون تقارير دورية؟','نعم. تقارير واضحة فيها الأرقام المهمة، وقراءتنا لها، والخطوات الجاية. التقرير عندنا أداة قرار، مو ملف للأرشيف.']];
+document.getElementById('faq').innerHTML=FAQ.map((f,i)=>`<details${i?'':' open'}><summary>${f[0]}<i>+</i></summary><div class="a">${f[1]}</div></details>`).join('');
+</script>
+</body>
+</html>
